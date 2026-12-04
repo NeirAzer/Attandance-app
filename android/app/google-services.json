@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "759834688337",
+    "firebase_url": "https://attendance-app-802ed-default-rtdb.firebaseio.com",
+    "project_id": "attendance-app-802ed",
+    "storage_bucket": "attendance-app-802ed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:759834688337:android:208c53a739cb1eac367170",
+        "android_client_info": {
+          "package_name": "com.example.attend_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcQylEFBaKePfH2qcRk5ff0v4igq2Fg10"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
